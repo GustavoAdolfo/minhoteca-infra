@@ -1,6 +1,6 @@
 resource "aws_sns_topic" "user_borrow_publisher" {
   name            = "${var.projeto}-alertas-admin"
-  display_name    = "Alertas Administrativos"
+  display_name    = "MinhotecaAlertas Administrativos"
   delivery_policy = <<EOF
 {
   "http": {
